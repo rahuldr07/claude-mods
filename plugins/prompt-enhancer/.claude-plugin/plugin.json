@@ -1,0 +1,54 @@
+{
+  "name": "prompt-enhancer",
+  "version": "2.1.0",
+  "description": "Prompt Coach v2: a live hints band scores your prompt as you type; ++ fast, +++ deep, ++? clarify-first, ++short tighten rewrites with kind-aware context, a preview pane (a accept, e edit, r regenerate, u undo), and a personal glossary that learns.",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "fastModel": {
+      "type": "string",
+      "title": "Fast rewrite model (++, ++?)",
+      "description": "Model for ++ and clarify-first rewrites",
+      "default": "sonnet",
+      "options": [
+        "sonnet",
+        "claude-opus-5-5",
+        "fable",
+        "haiku",
+        "opus"
+      ]
+    },
+    "deepModel": {
+      "type": "string",
+      "title": "Deep rewrite model (+++)",
+      "description": "Model for +++ rewrites (approaches, edge cases, test plan)",
+      "default": "claude-opus-5-5",
+      "options": [
+        "claude-opus-5-5",
+        "fable",
+        "opus",
+        "sonnet"
+      ]
+    },
+    "shortModel": {
+      "type": "string",
+      "title": "Tighten model (++short)",
+      "description": "Model for ++short (tighten only)",
+      "default": "haiku",
+      "options": [
+        "haiku",
+        "sonnet",
+        "claude-opus-5-5"
+      ]
+    },
+    "trailingTrigger": {
+      "type": "boolean",
+      "title": "Trailing ++ trigger",
+      "description": "Rewrite when a draft ends in \" ++\" (also +++, ++?, ++short). Off: only a leading ++ rewrites.",
+      "default": true
+    }
+  },
+  "author": {
+    "name": "rahuldr07"
+  },
+  "repository": "https://github.com/rahuldr07/claude-mods"
+}

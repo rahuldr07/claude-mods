@@ -1,0 +1,13 @@
+{
+  "name": "team-mods",
+  "owner": { "name": "rahuldr07" },
+  "metadata": { "description": "Claude Code mods shared with the team." },
+  "plugins": [
+    {
+      "name": "prompt-enhancer",
+      "source": "./plugins/prompt-enhancer",
+      "description": "Prompt Coach: a live hints band scores your prompt as you type; ++ fast, +++ deep, ++? clarify-first and ++short rewrites with a preview pane and a personal glossary.",
+      "category": "productivity"
+    }
+  ]
+}
